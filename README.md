@@ -2,9 +2,11 @@
   <img src="art/logo.png" width="760" alt="chad, printed on a punch card. The holes are real punch card code and read: chad, the bit of paper that falls out when you punch a card.">
 </p>
 
+This is a fork of [ZX41R/chad](https://github.com/ZX41R/chad), and the text below is mostly from there. It adds the Mica background, a button to paste without formatting, a mouse wheel that scrolls the list, and it opens at the mouse when the text cursor cannot be found. The clip and the numbers below are from the original.
+
 I copy and paste all day. The Windows clipboard history kept hanging on me, worse with every pin. So I built my own.
 
-chad takes over Win+V. Same key, looks like the rest of Windows 11, and your pins come along. One exe, 440 KB. No tray icon, no settings, nothing goes online.
+chad takes over Win+V. Same key, looks like the rest of Windows 11, and your pins come along. One exe, 455 KB. No tray icon, no settings, nothing goes online.
 
 <p align="center">
   <img src="art/demo.gif" width="760" alt="Two Notepad windows side by side getting the same keys at the same time. On the right chad's list is there at once and the text is pasted while the Windows panel on the left is still open.">
@@ -28,7 +30,7 @@ Time yours with `cargo run --release --example stopwatch`. It works on theirs an
 
 ## Get it
 
-Download [chad.exe](https://github.com/ZX41R/chad/releases/latest/download/chad.exe), run it, press Take over. Your Windows pins get copied first. Then Explorer restarts once, that's what lets go of Win+V.
+Download [chad.exe](https://github.com/jcnnik/chad/releases/latest/download/chad.exe), run it, press Take over. Your Windows pins get copied first. Then Explorer restarts once, that's what lets go of Win+V.
 
 It isn't signed, so SmartScreen will nag. More info, Run anyway. Or build it yourself with `cargo build --release`.
 
@@ -54,7 +56,7 @@ Click a text item to keep its formatting. To paste without formatting, move the 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="art/dark.png">
-  <img src="art/light.png" width="360" alt="The list with four pins on F1 to F4 and nine recent clips on 1 to 9. Each has the icon of the program it came from, one of them is a picture.">
+  <img src="art/light.png" width="360" alt="The list with four pins on F1 to F4 and nine recent clips on 1 to 9. Each has the icon of the program it came from, one of them is a picture. The mouse is over the second one, which shows the Aa button.">
 </picture>
 
 ## Inside
